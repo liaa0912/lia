@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Kampus Politeknik Nest</title>
+    <link rel="stylesheet" href="style10.css">
+</head>
+<body>
+    <header id="header-utama">
+        <h1>Politeknik Nest Indonesia</h1>
+        <p>Mengembangkan Inovasi, Teknologi, dan Kreativitas</p>
+    </header>
+
+    <nav class="navigasi">
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="form.html">Formulir</a></li>
+            <li><a href="flexbox.html">Data</a></li>
+            <li><a href="table.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form>
+            <label>Nama Lengkap:</label>
+            <input type="text">
+
+            <label>Email:</label>
+            <input type="email">
+
+            <label>Program Studi:</label>
+            <select>
+               <option>Teknologi Informasi</option>
+               <option>Desain Komunikasi Visual</option>
+               <option>Manajeman Bisnis</option>
+            </select>
+            
+            <button type="submit">Kirim</button>
+        </form>
+
+        <a href="#" id="btnTop" onclick="scrollToTop()">⬆️ Kembali ke Atas</a>
+
+        <a href="https://wa.me/628112951003" 
+           class="whatsapp-button" 
+           target="_blank">
+           💬 Hubungi Kami via WhatsApp
+        </a>
+    </main>
+
+    <script>
+        function scrollToTop() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+    <footer>
+        <p id="par_footer">&copy; 2025 Politeknik Nest Indonesia. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
